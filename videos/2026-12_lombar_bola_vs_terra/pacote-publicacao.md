@@ -5,8 +5,8 @@ Secundárias: exercício para lombar · levantamento terra lombar · bola suíç
 Público: quem treina com dor (consultoria online SuperaDOR + Paulínia) · Etapa: topo/meio · CTA: WhatsApp
 
 Arquivos
-- `fortalecer-a-lombar-bola-vs-terra-hugo-takeshiro-youtube-4k.mp4` (16:9, 4K, 59 s, com tela final de tabela e fonte)
-- `fortalecer-a-lombar-bola-vs-terra-hugo-takeshiro-reels-tiktok.mp4` (9:16, 1080×1920, 49 s, mesmo arquivo para Instagram e TikTok)
+- `fortalecer-a-lombar-bola-vs-terra-hugo-takeshiro-youtube-4k.mp4` (16:9, 4K, 1:13, com tela final de tabela e fonte)
+- `fortalecer-a-lombar-bola-vs-terra-hugo-takeshiro-reels-tiktok.mp4` (9:16, 1080×1920, 63 s, mesmo arquivo para Instagram e TikTok)
 - `legendas-youtube.srt` (subir no YouTube no lugar da automática)
 - `thumbnail-youtube.jpg` · `capa-reels-tiktok.jpg`
 
@@ -29,10 +29,10 @@ Importante: eletromiografia mede ativação muscular. Ela não prova ganho de fo
 Sua lombar dói no treino? Me chama no WhatsApp e me diz onde dói e há quanto tempo: https://wa.me/5519997362296
 
 Capítulos
-0:00 A bola fortalece a lombar?
-0:13 Terra e agachamento ativam mais a lombar
-0:27 Quando usar a bola na dor lombar
-0:49 Tabela do estudo e fonte
+0:00 A bola fortalece a lombar? Extensão e quatro apoios
+0:27 Terra e agachamento ativam mais a lombar
+0:40 Quando usar a bola na dor lombar
+1:03 Tabela do estudo e fonte
 
 Referência
 Nuzzo JL, McCaulley GO, Cormie P, Cavill MJ, McBride JM. Trunk muscle activity during stability ball and free weight exercises. J Strength Cond Res. 2008;22(1):95-102. doi:10.1519/JSC.0b013e31815ef8cd
@@ -78,6 +78,7 @@ Fortalecer a lombar: bola ou terra? A bola ativou só cerca de 20% do terra no e
 ---
 
 ## Observações da edição
-- A extensão na bola (44%) não foi gravada nos takes. Ela aparece só na tabela final do YouTube e na descrição.
+- Take da extensão na bola (IMG_9403) incluído logo após o gancho, com a fala do 44%.
+- Ilustrações esquemáticas do longuíssimo (L1) e do multífido (L5) entram quando os músculos são citados.
 - Na fala do terra houve um tropeço ("com 70… 50%"). Cortei o "70" e ficou "quando realizado… 50% da carga". O texto na tela deixa claro: TERRA COM 50% DA CARGA: 70% A 81%.
 - O gancho é o do seu roteiro: "Você quer fortalecer a lombar? O exercício na bola é o exercício mais fraco dessa lista."
