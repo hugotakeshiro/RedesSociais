@@ -5,7 +5,7 @@ Secundárias: exercícios para dor no ombro · treinar com dor no ombro · mangu
 Público: quem treina com dor (consultoria online SuperaDOR + presencial Paulínia) · Etapa: meio de funil (caso real + método) · CTA: WhatsApp
 
 Arquivos
-- `dor-no-ombro-o-que-treinar-hugo-takeshiro-youtube.mp4` (16:9, 1920×1080, 30 fps, 3:47, com tela final de 9 s para os elementos de tela final). Está na release `2026-12-dor-no-ombro` do repositório (o arquivo passa de 100 MB, limite do GitHub para arquivos dentro do repositório).
+- `dor-no-ombro-o-que-treinar-hugo-takeshiro-youtube.mp4` (16:9, 1920×1080, 30 fps, 3:47, com tela final de 9 s para os elementos de tela final). A versão no GitHub foi comprimida para caber no limite de 100 MB (87 MB). A versão em qualidade máxima (160 MB) foi entregue no chat: prefira essa para subir no YouTube.
 - `legendas-youtube.srt` (subir no YouTube no lugar da automática)
 - `thumbnail-youtube.jpg` (1280×720)
 
