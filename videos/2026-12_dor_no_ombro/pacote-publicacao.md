@@ -73,6 +73,6 @@ Hugo Takeshiro · Fisioterapeuta · Paulínia/SP e online (SuperaDOR)
 | 4 | 3:05 | 3:38 | "Dói o ombro até fazendo bíceps? Atenção." | WhatsApp na bio |
 
 ## Para conferir antes de publicar
-- A aluna aparece com o rosto em alguns trechos: confirmar que existe autorização por escrito de uso de imagem.
+- A aluna do vídeo é a esposa do Hugo (uso de imagem ok).
 - Legenda 1: a transcrição automática não entendeu bem a palavra antes de "no ombro" (deixei "incômodo"); trocar se você disse outra coisa (ex.: tendinite).
 - Legenda 23: "o manguito rotador é assim:" também foi reconstruído por contexto.
