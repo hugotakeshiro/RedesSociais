@@ -1,6 +1,8 @@
 # Dor no ombro: teste de força (Reels, TikTok e Shorts)
 
-Arquivo: `dor-no-ombro-teste-de-forca-hugo-takeshiro.mp4` (9:16, 29 s, sem som)
+Arquivos (9:16):
+- `dor-no-ombro-teste-de-forca-avatar-hugo-takeshiro.mp4`: avatar com a voz do Hugo e legendas na tela, 45 s
+- `dor-no-ombro-teste-de-forca-hugo-takeshiro.mp4`: só animação, 29 s, sem som
 
 ## Legenda
 
